@@ -45,6 +45,4 @@ Epoch 400 | Loss: 1.4303
 Generated sample:
 seafns weearnrn ookrk | | | t t |mpempmpmpm1c
 ```
-
-## License
-Released under the [MIT License](LICENSE).
+** give it a tiny run in your terminal (:
