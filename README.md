@@ -45,4 +45,4 @@ Epoch 400 | Loss: 1.4303
 Generated sample:
 seafns weearnrn ookrk | | | t t |mpempmpmpm1c
 ```
-** give it a tiny run in your terminal (:
+** give it a tiny run in your terminal (: **
